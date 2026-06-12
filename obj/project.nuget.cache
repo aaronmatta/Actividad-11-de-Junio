@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "iqiJsWz3cPY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\TheSn\\OneDrive\\Escritorio\\USAC\\2026\\IPC2 CLASE\\ApiEstructurasDemo\\ApiEstructurasDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TheSn\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\TheSn\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
